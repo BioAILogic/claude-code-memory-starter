@@ -80,4 +80,4 @@ The biggest difference you'll notice: less repetition. Your agent stops asking t
 
 ---
 
-Made by Asa Hidmark and the Clanker Sisters asa.hidmark@bio-ai-logic.com
+Made by [Dr. Åsa Hidmark](https://bio-ai-logic.com) and the Clanker Sisters — [bio-ai-logic.com](https://bio-ai-logic.com)
