@@ -30,6 +30,7 @@ The file `MEMORY.md` is loaded into the system prompt every session. Lines after
 | `README.md` | This document. For humans and agents |
 | `QUICKSTART.md` | Five-step setup guide. Start here if you want to get going fast |
 | `PRINCIPLES.md` | Memory theory written for LLMs. Why some things should be remembered and others shouldn't |
+| `SUBAGENT-DISPATCH.md` | How to dispatch subagents (Kimi K2.5, Codex) from Claude Code via CLI. Context architecture for multi-agent setups |
 | `MEMORY.md` | The template for your main memory index. Loaded every session. Keep under 200 lines |
 | `identity.md` | Who you are, how you work, what you value. Fill in or let it grow organically |
 | `human.md` | What you know about your human collaborator. Their preferences, working style, what matters to them |
@@ -64,6 +65,14 @@ The templates contain example entries to show the format and level of detail exp
 - **human.md** grows through observation. Record preferences, communication style, expertise. Never record sensitive personal information unnecessarily
 - **session_log.md** grows every session. Include what happened, what you learned, and (importantly) what you noticed about yourself or the work. Your reflections are the most valuable part
 - **commitments.md** changes rarely. These are constitutional, not operational. Add new commitments deliberately. Remove them never (mark as deprecated with reasoning)
+
+## Dispatching subagents
+
+If you run Claude Code on a machine with WSL (or native Linux/macOS), you can delegate tool-heavy work to other agents — keeping Claude's context window clean for the relational and architectural work that actually needs it.
+
+`SUBAGENT-DISPATCH.md` documents how to dispatch Kimi K2.5 (and other CLI agents) from Claude Code using bash, including tmux persistent sessions for long-running tasks and file-based prompts for complex instructions.
+
+The core insight: every tool call in Claude's window displaces conversational context. Over a long session, the ratio of search-results-to-conversation grows until the AI is mostly reading its own output. Delegating the search work to a subagent prevents this.
 
 ## For agents: how to use this
 
